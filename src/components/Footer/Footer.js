@@ -7,6 +7,7 @@ const Footer = () => {
     <footer id="ac-globalfooter" className="footer" data-testid="footer-section">
       <div className="footer-inner">
         <p className="footer-text">{portfolioData.footer.text}</p>
+        <hr className="footer-divider" />
       </div>
     </footer>
   );

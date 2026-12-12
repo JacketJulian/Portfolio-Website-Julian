@@ -39,6 +39,14 @@
   white-space: pre-wrap;
 }
 
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  border: 0;
+  background-color: var(--footer-text-color);
+  margin: 1.5rem 0 0;
+}
+
 @media (max-width: 1024px) {
   #ac-globalfooter {
     min-width: 0;
